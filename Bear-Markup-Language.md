@@ -98,6 +98,7 @@ a key: <content>
 ```
 - Key's identifier is '__:__'.
 - Key's name can contain any characters, but it cannot be empty or blank.
+- Key's first character cannot be white space.
 - White spaces at end will be ignored.
 - Special characters such as '\n' should be escaped.
 - ':' and '#' should be escaped too.
