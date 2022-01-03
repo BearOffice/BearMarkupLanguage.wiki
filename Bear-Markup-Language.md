@@ -39,6 +39,7 @@ A typical group label is as below:
 - White spaces at start and end will be ignored.
 - Group label's name can contain any characters, but it cannot be empty or blank.
 - The name 'default' is reserved and the default group is always at the top of the config file.(Default group does not have group label)
+- Group name must be unique.
 - Special characters such as '\n' should be escaped.
 
 ':' should be escaped too. The follow case will be interpreted as a key.  
@@ -86,6 +87,7 @@ A typical key alias is as below:
 - The identifier '__[__' must be placed at the beginning of the line.
 - Key alias cannot be empty or blank.
 - White spaces at start and end will be ignored.
+- Key alias will shadow the key with the same name that appears later.
 - Key alias name must match the following regex.  
   `@?[a-zA-Z_][a-zA-Z_0-9]*`.
 
@@ -99,6 +101,7 @@ a key: <content>
 - Key's identifier is '__:__'.
 - Key's name can contain any characters, but it cannot be empty or blank.
 - Key's first character cannot be white space.
+- Key must be unique in group.
 - White spaces at end will be ignored.
 - Special characters such as '\n' should be escaped.
 - ':' and '#' should be escaped too.
