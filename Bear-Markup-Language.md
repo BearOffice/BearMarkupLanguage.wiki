@@ -40,7 +40,7 @@ A typical group label is as below:
 - Group label's name can contain any characters, but it cannot be empty or blank.
 - The name 'default' is reserved and the default group is always at the top of the config file.(Default group does not have group label)
 - Group name must be unique.
-- Special characters such as '\n' should be escaped.
+- Special characters such as '\', '\n' should be escaped.
 
 ':' should be escaped too. The follow case will be interpreted as a key.  
 
@@ -103,7 +103,7 @@ a key: <content>
 - Key name must be unique in group.
 - Key's first character cannot be white space.
 - White spaces at end will be ignored.
-- Special characters such as '\n' should be escaped.
+- Special characters such as '\', '\n' should be escaped.
 - ':' and '#' should be escaped too.
 
 <br>
@@ -120,7 +120,7 @@ A typical escaped value is as below:
 - Escaped value does not have identifier.
 - The escaped value can contain any characters, but it cannot be empty or blank.
 - The white spaces at start and end will be ignored.
-- The special characters such as '\n' should be escaped.
+- The special characters such as '\', '\n' should be escaped.
 
 ### Literial value
 A typical literial value is as below:
