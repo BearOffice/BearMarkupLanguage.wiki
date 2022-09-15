@@ -19,8 +19,8 @@ product list:
   - phones
 
   > phones <
-    apple phone: 2
-    melon phone: 10
+  apple phone: 2
+  melon phone: 10
 ```
 
 # Elements
@@ -43,12 +43,12 @@ The following configs are invalid.
 ```
 key a: value
 
-    > a block <
-    key: abc
+  > a block <
+  key: abc
 ```
 ```
 Error: BearMarkupLanguage.Interpretation.Helpers.InvalidFormatException: Line 3  Character num 1:
-    > a block <
+  > a block <
 ^ Invalid line.
 ```
 <br>
