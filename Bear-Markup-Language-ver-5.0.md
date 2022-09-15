@@ -14,9 +14,9 @@ stock: $
     melon phone: 10
 
 > central store <
-  product list:
-    - fruits
-    - phones
+product list:
+  - fruits
+  - phones
 
   > phones <
     apple phone: 2
