@@ -73,7 +73,7 @@ key b: value
 - White spaces at start and end will be ignored.
 - Block key can contain any characters, but it cannot be empty or blank.
 - Keys of blocks with the same parent must be unique.
-- Special characters such as '\', '\n' should be escaped.
+- Special characters such as '\\', '\n' should be escaped.
 
 ':' should be escaped too. The follow case will be interpreted as a key.  
 Key name: `> a block`, value: `<`.  
@@ -158,7 +158,7 @@ a key: a value
 - Key name must be unique in block.
 - Key's first character cannot be white space.
 - White spaces at end will be ignored.
-- Special characters such as '\', '\n' should be escaped.
+- Special characters such as '\\', '\n' should be escaped.
 - ':' and '#' should be escaped too.
 <br>
 
@@ -195,7 +195,7 @@ a key: @
 Compact-form
 - Compact-form value can contain any characters except empty or white spaces.
 - White spaces at start and end will be ignored.
-- Special characters such as '\n' should be escaped.
+- Special characters such as '\\', '\n' should be escaped.
 
 Expand-form
 - Expand-form value's identifiers are '__@__' and '__|__'.
@@ -236,7 +236,7 @@ Compact-form
 - Compact-form list should be in one line and should have indentation.
 - Compact-form list should be placed below key line.
 - Every value in list should be surrounded by __""__.
-- Special characters in every basic value such as '\n' should be escaped.
+- Special characters in every basic value such as '\\', '\n' should be escaped.
 - '"'should be escaped too.
 
 Expand-form
@@ -278,7 +278,7 @@ Compact-form
 - Compact-form dictionary should be in one line and should have indentation.
 - Compact-form dictionary should be placed below key line.
 - Every key and basic value in dictionary should be surrounded by __""__ and be splitted by '__:__'.
-- Special characters in every key and basic value such as '\n' should be escaped.
+- Special characters in every key and basic value such as '\\', '\n' should be escaped.
 - '"'should be escaped too.
 
 Expand-form
