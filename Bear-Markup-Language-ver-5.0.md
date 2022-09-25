@@ -243,7 +243,8 @@ Expand-form
 - Expand-form list's nodes identifier is '__-__'
 - Expand-form list should be placed below key line.
 - Every node should have indentation.
-- Expand-form list cannot display empty list.
+- __Expand-form list cannot display empty list.__  
+  Such lists should be displayed in compact-form.
 <br>
 
 Empty(null) value is allowed.  
@@ -285,7 +286,9 @@ Expand-form
 - Expand-form dictionary's identifier is '__$__'.
 - Expand-form dictionary should be placed below key line.
 - Every node should have indentation.
-- Expand-form dictionary cannot display neither empty dictionary nor key that contains white space at start or end.
+- Special characters in key such as '\\', '\n' should be escaped.
+- __Expand-form dictionary cannot display neither empty dictionary nor key that contains white space at start or end.__  
+  Such dictionaries should be displayed in compact-form.
 <br>
 
 Compact-form dictionary does not require identifier '__$__'.  
